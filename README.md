@@ -51,24 +51,11 @@ My work ranges from concurrent C applications and algorithmic problem-solving to
 | [Codexion](https://github.com/SBIX7/codexion) | Concurrent simulation involving synchronization, scheduling and deadlock prevention. | C, POSIX Threads |
 | [Structural Bayesian Risk Analyzer](https://github.com/SBIX7/Structural-Bayesian-Risk-Analyzer) | Structural verification and Bayesian risk analysis with explainability. | Python, Bayesian Modeling |
 
-## 📊 GitHub Statistics
+## 📊 GitHub Activity
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=SBIX7&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SBIX7&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=8" alt="Most used programming languages" />
-
-<br/>
 
 <img src="https://streak-stats.demolab.com?user=SBIX7&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak" />
-
-</div>
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SBIX7&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true" width="100%" alt="GitHub contribution activity graph" />
 
 </div>
 
