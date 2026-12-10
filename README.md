@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f172a,100:2563eb&amp;height=190&amp;section=header&amp;text=Mohamed%20SBII&amp;fontSize=44&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=36&amp;desc=Software%20Engineering%20%7C%20Systems%20%7C%20AI&amp;descAlignY=58&amp;descSize=18" width="100%" alt="Mohamed SBII — Software Engineering, Systems and AI" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f172a,100:2563eb&amp;height=190&amp;section=header&amp;text=Mohamed%20SBII&amp;fontSize=44&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=36&amp;desc=Software%20Engineering%20%7C%20Systems%20%7C%20Networks%20%7C%20AI&amp;descAlignY=58&amp;descSize=18" width="100%" alt="Mohamed SBII — Software Engineering, Systems, Networks and AI" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=20&amp;duration=3000&amp;pause=900&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=800&amp;lines=Engineering+Student+%40+ENSA+Tangier;1337+%2F+42+Network;Systems+Programming+%7C+Concurrency+%7C+AI;Building+reliable+software+and+intelligent+tools" alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=20&amp;duration=3000&amp;pause=900&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=800&amp;lines=Engineering+Student+%40+ENSA+Tangier;1337+%2F+42+Network;Systems+Programming+%7C+Networks+%7C+AI;Building+reliable+software+and+intelligent+tools" alt="Animated introduction" />
 
 <br/>
 
@@ -21,15 +21,17 @@
 
 I'm **Mohamed SBII**, an engineering student at **ENSA Tangier** and a member of the **1337 / 42 Network**.
 
-I enjoy understanding how software works from the low level up, building reliable systems, and exploring the intersection of software engineering and artificial intelligence.
+I enjoy understanding how software works from the low level up, building reliable systems, and exploring the intersection of software engineering, computer networks, telecommunications, and artificial intelligence.
 
-My work ranges from concurrent C applications and algorithmic problem-solving to LLM-powered tools, RAG systems, and multi-agent architectures.
+My work ranges from concurrent C applications and algorithmic problem-solving to web development, networked systems, LLM-powered tools, RAG systems, and multi-agent architectures.
 
 ### 🎯 Areas of Interest
 
 - Systems Programming & Operating Systems
+- Computer Networks & Telecommunications
 - Algorithms, Data Structures & Problem Solving
 - Concurrency, Multithreading & Synchronization
+- Web Development & Databases
 - Artificial Intelligence & Large Language Models
 - Retrieval-Augmented Generation (RAG)
 - Multi-Agent Systems & Intelligent Applications
@@ -38,7 +40,7 @@ My work ranges from concurrent C applications and algorithmic problem-solving to
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,linux,bash,git,github,vscode&amp;theme=dark" alt="Python, C, C++, Linux, Bash, Git, GitHub and VS Code" />
+<img src="https://skillicons.dev/icons?i=python,c,cpp,php,js,mysql,linux,bash,git,github,vscode&amp;theme=dark" alt="Python, C, C++, PHP, JavaScript, SQL with MySQL, Linux, Bash, Git, GitHub and VS Code" />
 
 </div>
 
